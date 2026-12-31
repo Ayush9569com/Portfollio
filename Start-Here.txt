@@ -1,0 +1,149 @@
+AYUSH JAISWAL  /  FULL-STACK DEVELOPER
+Portfolio guide
+
+1. Open your website
+Double-click Ayush-Portfolio.html. Everything is embedded in this file.
+You can use it offline. Email, GitHub and LinkedIn open external apps or sites.
+
+2. Review the information
+Check the name, course status, CGPA, dates, email and LinkedIn URL.
+The résumé supplied the information. The website omits the phone number. The separate PDF includes it.
+No other document is required. A separate résumé PDF is optional.
+
+3. Make changes without coding
+Open Portfolio-Editor.html. Work through the five sections and expand each
+project or experience to edit it. Click Preview changes, then Download
+portfolio. The resulting index.html is your updated, standalone website.
+The editor does not upload your data or save changes after the tab closes.
+Keep your downloaded file. Editing a copy does not update an online version.
+Separate skills with commas. The site displays a logo for recognized
+technologies and a code symbol for other skills. Spoken languages appear
+under About Me, and computer science fundamentals appear below the icons.
+
+4. Strengthen the projects
+For Student Performance Dashboard, describe what a student or teacher can
+learn from the data. Mention the source of the data and how you displayed it.
+For Cartzone, describe one shopping feature you implemented and how the
+frontend communicated with the backend, if applicable.
+
+For each project, add the technologies you actually used, one contribution,
+a working repository URL and a demo URL if available. Leave missing links
+empty. The covers in the Projects section are illustrations.
+Use screenshots only after removing personal records, tokens and passwords.
+
+5. Create a PDF
+Open the portfolio in a browser. Choose Résumé, then Print or save PDF,
+and select Save as PDF in the print dialog. Check the preview before saving.
+The résumé opens as one page. Choose Zoom in for larger text or Fit page to see the whole sheet. The current profile prints on one A4 page.
+
+6. Share your finished copy
+Check each link and review the contact details before public sharing.
+You can share the standalone HTML file directly. For a web host, name it
+index.html and upload only that file as the home page. Keep the editor and
+source archive for yourself. Check the published URL on a phone and laptop.
+
+Advanced edits
+Extract the source archive. Edit src/profile.json for content, src/style.css
+and src/sky.css for layout, or src/render.js for project cards and details.
+Run node build.cjs from the extracted folder with Node.js installed.
+Open dist/index.html. The standalone HTML build needs no packages.
+The offline editor and source files are independent starting copies.
+
+One-page navigation
+Scroll down from Home to read About Me, Skills, Projects, GitHub,
+Certificates & Experience, AI Summit, then Contact. The menu stays at the top and
+jumps to any section. On a phone, open the menu in the upper right.
+Scroll normally or choose About me. The floating Top button appears as you
+scroll, with a blue ring showing how far you have read. On smaller
+screens, Top appears beside the name in the header. Select a project for
+details or read the experience timeline directly on the page.
+
+Local MERN version and inbox
+1. Install Node.js 22 or 24 and extract Portfolio-Source.zip.
+2. In the extracted folder, run npm ci, then npm start.
+   The first start downloads the MongoDB server binary to .local/bin
+   (about 600 MB on Windows). Allow space for the database too.
+3. Open http://127.0.0.1:4862/ and scroll to Get in Touch.
+   Save message stores the name, email, message and time on this computer.
+   Open email draft uses the visitor's email app and saves nothing to MongoDB.
+4. While the server runs, open another terminal in the same folder and run
+   npm run messages to read the 50 newest entries. No public inbox endpoint exists.
+5. Press Ctrl+C in the server terminal to stop it. Use npm start to restart.
+   Keep .local private. It contains the database and its local password.
+   Each extracted project uses its own inbox. Keep using the same folder.
+   The backend listens only on this computer. This is a local development setup.
+6. Run npm test to check request validation. The React form lives in
+   src/contact.jsx. Express handles POST /api/messages in server.cjs.
+   database.cjs manages the local MongoDB process and stores data on disk.
+
+Standalone version
+Ayush-Portfolio.html and the editor export use email drafts only.
+The visitor must send the draft in the email app. Edits in the offline
+editor do not change the MERN source. To edit that version, update
+src/profile.json and restart with npm start.
+
+GitHub activity
+The portfolio checks the public contribution feed when it opens and every
+30 minutes while the page is visible. It also checks when the connection
+returns. Choose Refresh to check now. GitHub and the feed may report
+activity with a delay. Checked at shows the last successful request time.
+The calendar uses github-contributions-api.jogruber.de with your public
+GitHub handle. No account credentials or form entries are sent to the feed.
+When the feed is unavailable, the calendar labels saved data. It uses the
+last response saved in this browser or the original bundled calendar.
+Select a highlighted square to see its date and count.
+
+Optional maintenance for the bundled offline calendar
+Save https://github.com/users/Ayush9569com/contributions as calendar.html
+beside build.cjs. Run node activity.cjs calendar.html src/activity.json and
+then node build.cjs. This step is unnecessary for automatic online updates.
+Photo and theme
+The original seated portrait is stored in src/ayush-original.png.
+The responsive frame uses CSS. The full photo is embedded in the HTML,
+including areas outside the visible crop. Review the entire photo before sharing.
+The portfolio opens in dark mode each time. Select the sun for the light
+sky-blue theme or the moon to return to dark mode. Reloading resets the theme.
+The mountain landscape uses inline SVG and CSS. Edit src/sky.css to change
+the theme. Reduced motion disables the sunrise and bird animations.
+Technology logos are embedded from Devicon v2.16.0.
+https://github.com/devicons/devicon
+The source archive includes the license in src/icons/DEVICON-LICENSE.txt.
+
+
+
+Interactions and signature
+Move the pointer onto a skill card to see three jumps. Reduced motion in
+the browser or operating system turns the jumps off. On narrow displays,
+swipe the contribution chart horizontally to see earlier months.
+The final section shows the name in the Allison handwriting font along
+with the role and up to six skills, starting with the MERN stack.
+Edit the name, role or skills in the editor or src/profile.json to change it.
+Allison is embedded under the SIL Open Font License. See src/Allison-OFL.txt.
+
+
+Final section
+Scroll past Contact to watch the signature write itself. Replay signature
+restarts the pen. Reduced motion shows the finished signature immediately.
+The pen paths in src/signature.js follow the lettering for Ayush Jaiswal.
+Changing the profile name displays the new name as static handwriting.
+
+About Me project viewer
+Choose Dashboard or Cartzone, then select the preview for details.
+Use Tab and Enter or the left and right arrow keys to switch projects.
+Choose View full size for the dashboard screenshot. Use arrow keys or
+swipe to pan, then choose Fit to window. Escape closes the dialog.
+The locally embedded src/edupulse.png shows only aggregate charts and
+metrics rendered from the public EduPulse demo. No roster is included.
+https://github.com/Ayush9569com/Student-Performance-Dashboard
+https://student-performance-dashboard-black.vercel.app/
+Cartzone uses the existing shopping bag illustration. Its screenshot
+and repository were unavailable. The viewer does not auto-advance.
+
+Certificates and photos
+Choose Certificates for the six certificate views and the experience timeline.
+AI Summit includes four summit photos and two NTPC photos in one gallery. Select a photo to enlarge it.
+Use the left and right arrow keys to browse and Escape to close the viewer.
+The original files in src/certificates and src/photos are embedded in the
+standalone site, including the full Netcamp collage. Review personal details
+and the people visible in the photos before sharing any copy.
+

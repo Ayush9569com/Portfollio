@@ -1,0 +1,21 @@
+const fs=require('node:fs'),path=require('node:path')
+process.chdir(__dirname)
+const read=name=>fs.readFileSync('src/'+name,'utf8')
+const css=('/* '+read('Allison-OFL.txt')+' */'+read('style.css')+'\n'+read('extra.css')+'\n'+read('sky.css')+'\n'+read('certificates.css')+'\n'+read('photos.css')+'\n'+read('resume.css')).replace('assets/Allison-Regular.woff2','data:font/woff2;base64,'+fs.readFileSync('src/Allison-Regular.woff2').toString('base64'))
+const logos=Object.fromEntries(fs.readdirSync('src/icons').filter(f=>f.endsWith('.svg')).map(f=>[path.basename(f,'.svg'),fs.readFileSync('src/icons/'+f).toString('base64')]))
+const credits='/* Technology icons from https://github.com/devicons/devicon (v2.16.0)\n'+read('icons/DEVICON-LICENSE.txt')+'\n*/\n'
+const certificateImages=Object.fromEntries(['eduskills','netcamp','ieee'].map(name=>[name,'data:image/jpeg;base64,'+fs.readFileSync('src/certificates/'+name+'.jpg').toString('base64')]))
+const js=credits+read('app.js')+'\n'+read('signature.js')+'\n'+read('render.js').replace('DASHBOARD_PNG',()=>fs.readFileSync('src/edupulse.png').toString('base64')).replace('ICON_DATA',()=>JSON.stringify(logos)).replace('ACTIVITY_JSON',()=>JSON.stringify(JSON.parse(read('activity.json'))))
+const scripts=js+'\n'+read('photos.js')+'\n'+read('certificates.js').replace('CERTIFICATE_IMAGES',()=>JSON.stringify(certificateImages))
+new Function(scripts)
+const data=JSON.stringify(JSON.parse(read('profile.json'))).replaceAll('<','\\u003c')
+const photo=name=>'data:image/jpeg;base64,'+fs.readFileSync('src/photos/'+name+'.jpg').toString('base64')
+const html=read('index.html')
+ .replace('ORIGINAL_PHOTO',()=> 'data:image/png;base64,'+fs.readFileSync('src/ayush-original.png').toString('base64'))
+ .replace(/\b([A-Z_]+)_PHOTO\b/g,(_,name)=>photo(name.toLowerCase().replaceAll('_','-')))
+ .replace('/*STYLE*/',()=>css).replace('/*APP*/',()=>scripts).replace('PROFILE_DATA',()=>data)
+if(/PROFILE_DATA/.test(html))throw Error('Unexpected data')
+fs.mkdirSync('dist',{recursive:true})
+fs.writeFileSync('dist/index.html',html)
+
+

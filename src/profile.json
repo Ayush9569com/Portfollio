@@ -1,0 +1,96 @@
+{
+  "name": "Ayush Jaiswal",
+  "role": "Full-Stack Developer",
+  "headline": "I’m a computer science student exploring the MERN stack, SQL, and software testing.",
+  "bio": "I’m pursuing a B.Tech in Computer Science and Engineering at RKGITM. I enjoy competitive coding and working through problems in Java and Python. Outside of programming, I like playing cricket.",
+  "email": "ayushjaiswal16449@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/ayush-jaiswal-43bbba35a",
+  "github": "https://github.com/Ayush9569com",
+  "location": "Ghaziabad, Uttar Pradesh",
+  "skills": [
+    [
+      "MERN stack",
+      "MongoDB, Express.js, React, Node.js"
+    ],
+    [
+      "Programming",
+      "Java, Python, JavaScript, SQL"
+    ],
+    [
+      "Web & data",
+      "HTML, CSS, MySQL"
+    ],
+    [
+      "Fundamentals",
+      "Data structures and algorithms, Object-oriented programming, DBMS"
+    ],
+    [
+      "Tools",
+      "Git, GitHub, VS Code"
+    ],
+    [
+      "Languages",
+      "Hindi (native), English (fluent)"
+    ]
+  ],
+  "projects": [
+    {
+      "title": "Student Performance Dashboard",
+      "category": "Academic mini-project",
+      "description": "A dashboard for reviewing student performance. I worked on this mini-project as part of my computer science coursework.",
+      "detail": "",
+      "stack": "",
+      "repo": "https://github.com/Ayush9569com/Student-Performance-Dashboard",
+      "live": "https://student-performance-dashboard-black.vercel.app/",
+      "art": "chart"
+    },
+    {
+      "title": "Cartzone",
+      "category": "E-commerce website",
+      "description": "An academic web development project focused on building an online shopping website.",
+      "detail": "",
+      "stack": "",
+      "repo": "",
+      "live": "",
+      "art": "cart"
+    }
+  ],
+  "history": [
+    [
+      "Internship",
+      "SQL and Database Management Systems",
+      "EduSkills",
+      "I created and updated tables, wrote SQL queries, and practised joins. I also studied relationships between tables and how to use normalization to reduce duplicate data."
+    ],
+    [
+      "Winter internship",
+      "Network Management, Web Development and Android with Core Java",
+      "Netcamp Solutions Private Limited",
+      "From February to March 2026, I completed Netcamp’s winter internship and industrial training in association with RKGIT Ghaziabad."
+    ],
+    [
+      "Training",
+      "Full Stack Software Testing & Automation Engineering",
+      "EduSkills Foundation",
+      "I learned how to design test cases, track bugs, and identify where automated tests can help."
+    ],
+    [
+      "Education",
+      "B.Tech in Computer Science & Engineering",
+      "Raj Kumar Goel Institute of Technology and Management, Ghaziabad",
+      "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh · In progress · CGPA 7.96. My coursework includes data structures, algorithms, database management, operating systems, and object-oriented programming."
+    ],
+    [
+      "Education",
+      "Class XII · Science (PCM)",
+      "Oxford Public School · CBSE",
+      "May 2024 · Physics, Chemistry and Mathematics"
+    ],
+    [
+      "Certifications",
+      "EduSkills certificates",
+      "EduSkills",
+      "SQL and Database Management Systems · Full Stack Software Testing & Automation Engineering"
+    ]
+  ]
+}

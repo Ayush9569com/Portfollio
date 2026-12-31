@@ -1,0 +1,84 @@
+/* Certificate library */
+#frame #experience #experience-title{position:relative;top:auto}
+.cert-toolbar,#certFilters,.cert-byline,.cert-head,.cert-controls,.viewer-nav,.viewer-zoom{
+ display:flex;align-items:center;gap:10px
+}
+.cert-toolbar,.cert-byline,.cert-head,.cert-controls{justify-content:space-between}
+.cert-toolbar,#certFilters,.cert-controls{flex-wrap:wrap}
+.cert-toolbar{margin-bottom:24px}
+#certFilters{gap:7px}
+#certFilters button{border-radius:28px;min-height:44px;padding:7px 19px;background:var(--glass);border:1px solid var(--line);font-weight:550;line-height:1.25;color:var(--dim)}
+#certFilters button:hover{border-color:var(--accent)}
+#certFilters button[aria-pressed=true]{color:var(--onCta);background:var(--cta);border-color:var(--cta)}
+#certCount{font-size:.94rem;color:var(--dim)}
+#certGallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,30px);list-style:none;padding:0;margin:0}
+.cert-card{background:var(--paper);color:var(--ink);border:1px solid var(--line);display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;text-align:left;border-radius:18px;box-shadow:var(--shadow);transition:border-color .2s,box-shadow .2s}
+.cert-card:is(:hover,:focus-visible){border-color:var(--accent);box-shadow:0 12px 30px #10609319;color:var(--ink)}
+.cert-photo{width:100%;display:grid;place-items:center;background:linear-gradient(132deg,var(--tint),var(--glass));padding:16px;aspect-ratio:1.42;container-type:size;overflow:hidden;border-bottom:1px solid var(--rule)}
+.cert-photo svg{height:auto;width:auto;max-height:100cqh;max-width:100cqw;overflow:hidden;box-shadow:0 4px 13px #13284024}
+.cert-caption{display:block;width:100%;padding:17px 19px 22px;position:relative}
+.cert-byline{font-size:.88rem;line-height:1.4;color:var(--dim);flex-wrap:wrap;gap:4px 8px}
+.cert-byline b{color:var(--accent);font-weight:650}
+.cert-caption strong{display:block;font-size:clamp(1.05rem,1.28vw,1.25rem);line-height:1.34;font-weight:600;letter-spacing:-.018em;margin-top:10px;padding-right:28px;text-wrap:pretty}
+.cert-expand,.viewer-nav svg{fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.8}
+.cert-expand{position:absolute;right:18px;bottom:22px;color:var(--accent);width:19px;height:19px}
+#experience .timeline-title{font-family:var(--headline);font-size:clamp(2rem,3.3vw,3.3rem);font-weight:500;margin:clamp(46px,5vw,78px) 0 35px}
+#experience #history p{max-width:78ch}
+@media(max-width:1050px){#certGallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){
+ #certGallery{grid-template-columns:1fr;gap:19px}
+ #certFilters button{font-size:.9rem;padding-inline:12px}
+ #certFilters{gap:6px}
+ .cert-toolbar{margin-bottom:15px}
+ #certCount{font-size:.86rem}
+ .cert-caption{padding:16px}
+ .cert-photo{padding:12px}
+ #frame #experience #experience-title{font-size:clamp(2.08rem,9vw,3rem)}
+}
+@media(max-width:389px){#certFilters{display:grid;grid-template-columns:1fr 1fr;width:100%}}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){
+ .cert-expand{transition:transform .18s}
+ .cert-card:hover .cert-expand{transform:scale(1.16)}
+}
+
+/* A native modal owns focus and Escape. Only its image pane pans. */
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#certViewer{width:min(95vw,1100px);max-width:none;max-height:96dvh;padding:0;overflow:auto;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.viewer-frame{display:grid;grid-template-rows:auto minmax(150px,1fr) auto auto;height:min(92dvh,980px);gap:14px;padding:clamp(16px,2vw,28px);min-width:0}
+.viewer-frame>*{min-width:0}
+.cert-head{align-items:flex-start}
+#certPosition{font-size:.9rem;color:var(--accent);line-height:1.5;font-weight:550}
+#certViewer #certName{font-size:clamp(1.4rem,2.35vw,2rem);margin:4px 0 0;line-height:1.14;padding:0;letter-spacing:-.03em;text-wrap:pretty}
+#certViewer #certName::after{display:none}
+#certViewport{display:flex;overflow:auto;overscroll-behavior:contain;background:var(--back);border-radius:10px;min-height:0;scrollbar-width:thin;scrollbar-color:var(--accent) var(--back)}
+#certViewport:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#certCanvas{margin:auto;flex:none}
+#certCanvas svg{display:block;width:100%;height:100%;overflow:hidden}
+#certDescription{font-size:.94rem;line-height:1.45;margin:0;color:var(--dim)}
+#certViewer .icon,#certViewer .btn{min-width:44px;min-height:44px;transition:background-color .2s}
+#certViewer .icon:hover,#certViewer .btn:hover{transform:none;background:var(--tint)}
+#certViewer button:disabled{opacity:.46;cursor:default}
+.viewer-zoom .icon{font-size:1.4rem}
+.viewer-zoom .btn{min-width:104px}
+#certViewer #showCollage{color:var(--accent);padding-inline:16px}
+.cert-controls{padding-top:12px;border-top:1px solid var(--rule)}
+@media(max-width:650px){
+ #certViewer{width:100%;height:100dvh;max-height:100dvh;margin:0;border-radius:0;border:0}
+ .viewer-frame{height:100dvh;gap:12px;padding:18px 14px max(14px,env(safe-area-inset-bottom))}
+ #certPosition,#certDescription{font-size:.86rem}
+ .cert-controls{gap:10px 5px}
+ .viewer-nav,.viewer-zoom{gap:5px}
+ #certViewer .btn{font-size:.88rem;padding-inline:10px;min-width:80px}
+ #certViewer #showCollage{width:100%}
+}
+@media(max-width:360px){
+ .viewer-frame{padding-inline:10px}
+ .viewer-nav,.viewer-zoom{gap:3px}
+ #certViewer .icon{width:44px;height:44px}
+}
+@media(max-height:510px){
+ .viewer-frame{height:auto;grid-template-rows:auto minmax(200px,57dvh) auto auto;padding:12px;gap:9px}
+ #certViewer .cert-head{position:sticky;top:0;background:var(--paper);padding:5px 0;z-index:1}
+}
+@media(forced-colors:active){#certFilters button[aria-pressed=true]{outline:2px solid Highlight}}
+@media print{#certFilters,#certCount{display:none}.cert-card{break-inside:avoid}}
